@@ -1,0 +1,26 @@
+doctype html
+html
+  head
+    title= title
+    style.
+      button {
+        margin-top: 15px;
+        padding: 8px 16px;
+      }
+
+  body
+    h1 Create New Record
+
+    form(action="/update-cobj" method="POST")
+      label(for="name") Name:
+      input(type="text" id="name" name="name" required)
+      
+      label(for="author") Author:
+      input(type="text" id="author" name="author" required)
+      
+      label(for="year") Year:
+      input(type="text" id="year" name="year" required)
+      
+      button(type="submit") Submit
+      
+    a(href="/") Return to the homepage
