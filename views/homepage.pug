@@ -1,0 +1,38 @@
+doctype html
+html
+  head
+    title= title
+    style.
+      table {
+        border-collapse: collapse;
+        margin-top: 20px;
+      }
+      th, td {
+        border: 1px solid #ccc;
+        padding: 10px 15px;
+        text-align: left;
+      }
+      th {
+        background-color: #f2f2f2;
+      }
+
+  body
+    h1 Custom Object Table
+    a(href="/update-cobj") Add to this table
+    
+    if data && data.length
+      table
+        thead
+          tr
+            th Name
+            th Author
+            th Year
+        tbody
+          each record in data
+            tr
+              td= record.properties.name
+              td= record.properties.author
+              td= record.properties.year
+    
+    else
+      p No records found.
